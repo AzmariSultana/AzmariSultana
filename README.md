@@ -54,8 +54,8 @@ A full-featured e-commerce platform with authentication, product filtering, cart
 `MongoDB` `Express.js` `React` `Node.js` `Tailwind CSS` `Cloudinary`
 
 **[Facial Emotion & Ambiguity Lab](https://fer-ambiguity-lab.azrova.workers.dev/)**  
-A ResNet-34 model with a spatial attention module, trained on AffectNet and fine-tuned on FER2013, with rich visualisations and single-image inference.  
-`Python` `PyTorch` `ResNet-34` `Spatial Attention`
+An end-to-end facial emotion recognition system that detects mixed emotions and estimates prediction uncertainty using a lightweight evidential learning approach, deployed as a fast, privacy-preserving browser application.  
+`Python` `PyTorch` `Next.js` `ONNX Runtime Web` `ConvNeXt-Tiny` `ViT-B/16` `Cloudflare Workers`
 
 **[7UP VS FreeKick](https://7up-vs-free-kick.vercel.app/)**  
 A browser-based 3D football arcade game featuring one-on-one matches inspired by the Brazil–Argentina rivalry. Includes local and online multiplayer, AI opponents, responsive controls, and cross-platform gameplay for desktop and mobile browsers.  
