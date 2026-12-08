@@ -53,7 +53,7 @@ A full-stack waste management platform with role-based portals, AI-assisted wast
 A full-featured e-commerce platform with authentication, product filtering, cart management, order tracking, and an admin dashboard with live statistics.  
 `MongoDB` `Express.js` `React` `Node.js` `Tailwind CSS` `Cloudinary`
 
-**[Facial Emotion Recognition](https://github.com/AzmariSultana/Facial-Emotion-Recognizer)**  
+**[Facial Emotion & Ambiguity Lab](https://fer-ambiguity-lab.azrova.workers.dev/)**  
 A ResNet-34 model with a spatial attention module, trained on AffectNet and fine-tuned on FER2013, with rich visualisations and single-image inference.  
 `Python` `PyTorch` `ResNet-34` `Spatial Attention`
 
