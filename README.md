@@ -8,10 +8,10 @@ Computer Science and Engineering graduate from BRAC University who builds reliab
 **Open to opportunities** · Dhaka, Bangladesh
 
 <p>
-  <a href="https://azmarisultana.vercel.app/"><img src="./assets/link-portfolio.svg" height="36" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/azmari-sultana-a843a0252/"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/azmarisultana/"><img src="./assets/link-leetcode.svg" height="36" alt="LeetCode" /></a>
-  <a href="mailto:azmari.sultana47@gmail.com"><img src="./assets/link-email.svg" height="36" alt="Email" /></a>
+  <a href="https://azmarisultana.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg" /><img src="./assets/link-portfolio-light.svg" height="38" alt="Portfolio" /></picture></a>
+  <a href="https://www.linkedin.com/in/azmari-sultana-a843a0252/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><img src="./assets/link-linkedin-light.svg" height="38" alt="LinkedIn" /></picture></a>
+  <a href="https://leetcode.com/u/azmarisultana/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-leetcode-dark.svg" /><img src="./assets/link-leetcode-light.svg" height="38" alt="LeetCode" /></picture></a>
+  <a href="mailto:azmari.sultana47@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" /><img src="./assets/link-email-light.svg" height="38" alt="Email" /></picture></a>
 </p>
 
 ## Achievement
