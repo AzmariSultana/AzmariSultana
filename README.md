@@ -1,110 +1,85 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117%2C50:8E3A63%2C100:0D1117&height=200&section=header&text=Azmari%20Sultana&fontSize=44&fontColor=F7B2CF&fontAlignY=36&desc=BRAC%20University%20%7C%20Computer%20Science%20and%20Engineering&descSize=16&descAlignY=56" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7B2CF%2C50:D9739F%2C100:F7B2CF&height=200&section=header&text=Azmari%20Sultana&fontSize=44&fontColor=5A2340&fontAlignY=36&desc=BRAC%20University%20%7C%20Computer%20Science%20and%20Engineering&descSize=16&descAlignY=56" alt="Azmari Sultana" />
-  </picture>
+<p>
+  <img src="./assets/header.svg" width="100%" alt="Azmari Sultana, Computer Science and Engineering, BRAC University" />
 </p>
-
-<p align="center">
-  <a href="https://azmarisultana.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/azmari-sultana-a843a0252/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/azmarisultana/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="mailto:azmari.sultana47@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<p align="center">
-  <img src="https://api.iconify.design/mdi/map-marker-outline.svg?color=%238B949E" height="16" alt="Location" />
-  Dhaka, Bangladesh
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/mdi/circle.svg?color=%232EA043" height="11" alt="Open" />
-  <b>Open</b> to Opportunities
-</p>
-
----
-
-## About Me
 
 Computer Science and Engineering graduate from BRAC University who builds reliable, scalable software for real-world problems. My work spans full-stack development, machine learning, systems programming, and embedded systems, with a research focus on intrusion detection for Edge IoT networks.
 
----
+**Open to opportunities** · Dhaka, Bangladesh
 
-## Technical Skills
+<p>
+  <a href="https://azmarisultana.vercel.app/"><img src="./assets/link-portfolio.svg" height="36" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/azmari-sultana-a843a0252/"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/azmarisultana/"><img src="./assets/link-leetcode.svg" height="36" alt="LeetCode" /></a>
+  <a href="mailto:azmari.sultana47@gmail.com"><img src="./assets/link-email.svg" height="36" alt="Email" /></a>
+</p>
 
-| Category | Stack |
+## Achievement
+
+**National Finalist, Brainchild Season 2.0** · JnU AI & IT Fest 2026, Jagannath University<br />
+Selected among the top 15 teams nationwide for Circuvo, an AI-powered smart waste management platform, presented to industry experts and judges.<br />
+<sub><b>Certificate ID:</b> JnUITS-AIF-BC2007 · <a href="https://jnuits.org.bd/certificates">Verify</a></sub>
+
+## Technical skills
+
+| Area | Tools |
 |---|---|
-| Languages | Python, TypeScript, JavaScript, C, 8086 Assembly |
-| Frontend | Next.js, React, Tailwind CSS, HTML5, CSS3 |
-| Backend | Node.js, Express.js, Flask, Socket.IO |
-| Databases & ORM | PostgreSQL, MySQL, MongoDB, Prisma |
-| Machine Learning | PyTorch, Scikit-learn, Pandas, NumPy, Matplotlib |
-| Systems & Embedded | POSIX Threads, Concurrency, Embedded C++, I2C/UART, GSM/GPS Modules |
-| Graphics | OpenGL, PyOpenGL, GLUT |
-| Tools & Services | Git, Gemini API, Cloudinary |
-
----
+| **Languages** | Python, TypeScript, JavaScript, C, 8086 Assembly |
+| **Frontend** | Next.js, React, Tailwind CSS, HTML5, CSS3 |
+| **Backend** | Node.js, Express.js, Flask, Socket.IO |
+| **Databases and ORM** | PostgreSQL, MySQL, MongoDB, Prisma |
+| **Machine learning** | PyTorch, Scikit-learn, Pandas, NumPy, Matplotlib |
+| **Systems and embedded** | POSIX Threads, Concurrency, Embedded C++, I2C/UART, GSM/GPS Modules |
+| **Graphics** | OpenGL, PyOpenGL, GLUT |
+| **Tools and services** | Git, Gemini API, Cloudinary |
 
 ## Projects
 
-**[Circuvo](https://circuvo-azrova.vercel.app)**  
-A full-stack waste management platform with role-based portals, AI-assisted waste classification, real-time bidding, route optimization, secure authentication, and live communication.  
-`Next.js` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma` `Gemini API` `Socket.IO`
+**[Circuvo](https://github.com/AzmariSultana/Circuvo)**<br />
+Waste management platform with role-based portals, AI-assisted waste classification, real-time bidding, route optimization and live communication.<br />
+<sub><b>Built with:</b> Next.js, TypeScript, Node.js, Express.js, PostgreSQL, Prisma, Gemini API, Socket.IO</sub>
 
-**[Florazon](https://florazon.vercel.app)**  
-A full-featured e-commerce platform with authentication, product filtering, cart management, order tracking, and an admin dashboard with live statistics.  
-`MongoDB` `Express.js` `React` `Node.js` `Tailwind CSS` `Cloudinary`
+**[Facial Emotion & Ambiguity Lab](https://fer-ambiguity-lab.azrova.workers.dev/)**<br />
+End-to-end emotion recognition system that detects mixed emotions and estimates prediction uncertainty with evidential learning. Runs in the browser to keep user data private.<br />
+<sub><b>Built with:</b> Python, PyTorch, Next.js, ONNX Runtime Web, ConvNeXt-Tiny, ViT-B/16, Cloudflare Workers</sub>
 
-**[Facial Emotion & Ambiguity Lab](https://fer-ambiguity-lab.azrova.workers.dev/)**  
-An end-to-end facial emotion recognition system that detects mixed emotions and estimates prediction uncertainty using a lightweight evidential learning approach, deployed as a fast, privacy-preserving browser application.  
-`Python` `PyTorch` `Next.js` `ONNX Runtime Web` `ConvNeXt-Tiny` `ViT-B/16` `Cloudflare Workers`
+**[Florazon](https://github.com/AzmariSultana/Florazon)**<br />
+E-commerce platform with authentication, product filtering, cart management, order tracking and an admin dashboard with live statistics.<br />
+<sub><b>Built with:</b> MongoDB, Express.js, React, Node.js, Tailwind CSS, Cloudinary</sub>
 
-**[7UP VS FreeKick](https://7up-vs-free-kick.vercel.app/)**  
-A browser-based 3D football arcade game featuring one-on-one matches inspired by the Brazil–Argentina rivalry. Includes local and online multiplayer, AI opponents, responsive controls, and cross-platform gameplay for desktop and mobile browsers.  
-`JavaScript` `Three.js` `WebGL` `Node.js` `Express.js` `WebSocket` `HTML5` `CSS3`
+**[7UP VS FreeKick](https://7up-vs-free-kick.vercel.app/)**<br />
+Browser-based 3D football game with one-on-one matches, local and online multiplayer, AI opponents, and responsive controls for desktop and mobile.<br />
+<sub><b>Built with:</b> JavaScript, Three.js, WebGL, Node.js, Express.js, WebSocket, HTML5, CSS3</sub>
 
-**[Football Mania](https://azmarisultana.github.io/Football-Mania)**  
-A 3D interactive football game with dynamic daylight, zone-based scoring, a wall of defenders, zoom mechanics, and a countdown timer.  
-`Python` `PyOpenGL` `GLUT` `OpenGL Shading`
+**[Smart Bike Security & Tamper Detection](https://github.com/AzmariSultana/Smart-Bike-Security-and-Tamper-Detection-System)**<br />
+Low-power anti-theft system that uses sensor fusion to tell bumps from tampering, with GSM alerts in under 100 ms, live Google Maps tracking and EEPROM event logging.<br />
+<sub><b>Built with:</b> Embedded C++, ADXL345, SIM800L GSM, NEO-6M GPS, I2C/UART</sub>
 
-**[Smart Bike Security & Tamper Detection](https://github.com/AzmariSultana/Smart-Bike-Security-and-Tamper-Detection-System)**  
-A low-power anti-theft system that uses sensor fusion to distinguish bumps from tampering, with sub-100 ms GSM alerts, live Google Maps tracking, and EEPROM event logging.  
-`Embedded C++` `ADXL345` `SIM800L GSM` `NEO-6M GPS` `I2C/UART`
+**[Multithreaded Process Manager Simulator](https://github.com/AzmariSultana/Multithreaded-Process-Manager-Simulator)**<br />
+Thread-safe OS process manager supporting fork, exit, wait and kill, with a non-polling monitor thread for real-time state snapshots.<br />
+<sub><b>Built with:</b> C, POSIX Threads, Mutex Locks, Condition Variables</sub>
 
-**[Multithreaded Process Manager Simulator](https://github.com/AzmariSultana/Multithreaded-Process-Manager-Simulator)**  
-A concurrent, thread-safe OS process-manager simulator supporting fork, exit, wait, and kill, with a non-polling monitor thread for real-time state snapshots.  
-`C` `POSIX Threads` `Mutex Locks` `Condition Variables`
+**[Football Mania](https://github.com/AzmariSultana/Football-Mania)**<br />
+3D interactive football game with dynamic daylight, zone-based scoring, a wall of defenders, zoom mechanics and a countdown timer.<br />
+<sub><b>Built with:</b> Python, PyOpenGL, GLUT, OpenGL Shading</sub>
 
-**[Local Event Booking System](https://github.com/AzmariSultana/Local-Event-Booking-System)**  
-A menu-driven ticket booking system with multi-category events, cart management, ticket modification and cancellation, itemised billing with discounts, and a password-protected admin mode.  
-`Intel 8086 Assembly`
+**[Local Event Booking System](https://github.com/AzmariSultana/Local-Event-Booking-System)**<br />
+Menu-driven ticket booking system with multi-category events, cart management, ticket changes and cancellation, itemized billing with discounts, and a password-protected admin mode.<br />
+<sub><b>Built with:</b> Intel 8086 Assembly</sub>
 
-**[Software Quality Checker](https://github.com/AzmariSultana/Software-Quality-Checker)**  
-A machine learning model that assesses software quality metrics, with comprehensive data visualisation.  
-`Python` `Scikit-learn` `Pandas` `NumPy` `Matplotlib`
-
----
+**[Software Quality Checker](https://github.com/AzmariSultana/Software-Quality-Checker)**<br />
+Machine learning model that assesses software quality metrics, with comprehensive data visualization.<br />
+<sub><b>Built with:</b> Python, Scikit-learn, Pandas, NumPy, Matplotlib</sub>
 
 ## Research
 
-**A Cross-Architecture Benchmark of Tree-Based and Neural Models for Intrusion Detection in Centralized and Federated Edge IoT Networks**  
-*Undergraduate Thesis · BRAC University*
+**[A Cross-Architecture Benchmark of Tree-Based and Neural Models for Intrusion Detection in Centralized and Federated Edge IoT Networks](https://github.com/mebmrauf/PC-SWP-FedTree)**
+<br />Undergraduate thesis, BRAC University
 
-- Compared Decision Tree, XGBoost, ANN, and SNN across four Edge IoT benchmark datasets
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/thesis-dark.svg" />
+  <img src="./assets/thesis-light.svg" width="100%" alt="Thesis setup: four Edge IoT datasets, four models (Decision Tree, XGBoost, ANN, SNN), centralized and federated training with 15 non-IID clients, compared on energy use, model size and complexity" />
+</picture>
+
+- Compared Decision Tree, XGBoost, ANN and SNN across four Edge IoT benchmark datasets
 - Evaluated centralized and federated learning with 15 simulated clients under multiple non-IID settings
-- Analyzed efficiency in terms of energy consumption, model size, and computational complexity
-
-`Federated Learning` `Intrusion Detection` `IoT Security` `XGBoost` `Spiking Neural Networks`
-
----
-
-## Achievements
-
-**National Finalist, Brainchild Season 2.0**  
-JnU AI & IT Fest 2026 · Jagannath University
-
-Selected among the Top 15 teams nationwide for *Circuvo*, an AI-powered smart waste management platform, presented to industry experts and judges.
-
-Certificate ID: `JnUITS-AIF-BC2007` · [Verify](https://jnuits.org.bd/certificates)
-
----
-
-<p align="center"><i>Thanks for stopping by.</i></p>
+- Analyzed energy consumption, model size and computational complexity
