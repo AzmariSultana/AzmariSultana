@@ -84,3 +84,11 @@ Machine learning model that assesses software quality metrics, with comprehensiv
 - Compared Decision Tree, XGBoost, ANN and SNN across four Edge IoT benchmark datasets
 - Evaluated centralized and federated learning with 15 simulated clients under multiple non-IID settings
 - Analyzed energy consumption, model size and computational complexity
+
+
+## GitHub contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzmariSultana/AzmariSultana/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/AzmariSultana/AzmariSultana/output/snake-light.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph" />
+</picture>
