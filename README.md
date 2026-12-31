@@ -1,6 +1,7 @@
-<p>
-  <img src="./assets/header.svg" width="100%" alt="Azmari Sultana, Computer Science and Engineering, BRAC University" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <img src="./assets/header-light.svg" width="100%" alt="Azmari Sultana, Computer Science and Engineering, BRAC University" />
+</picture>
 
 Computer Science and Engineering graduate from BRAC University who builds reliable, scalable software for real-world problems. My work spans full-stack development, machine learning, systems programming, and embedded systems, with a research focus on intrusion detection for Edge IoT networks.
 
